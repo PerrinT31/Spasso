@@ -6,7 +6,7 @@ SP112;Unisex Wool Scarf;Moon Grey Heather;One Size;102104;102101;0;;SP112_102104
 SP112;Unisex Wool Scarf;Navy Blue;One Size;102105;102101;0;;SP112_102105_102101;3663639727839
 SP112;Unisex Wool Scarf;Volcano Grey Heather;One Size;102106;102101;0;;SP112_102106_102101;3663639727846
 SP120;Fouta;Cedar Brown Heather;One Size;96246;96245;1835;;SP120_96246_96245;3663639149648
-SP121;Honeycomb striped plaid;Pampa Beige;One Size;96248;96247;1862;;SP121_96248_96247;3663639149655
+SP121;Honeycomb striped plaid;Pampa Beige;One Size;96248;96247;1861;;SP121_96248_96247;3663639149655
 SP122;Linen shopping bag;Black;One Size;91631;91630;1777;;SP122_91631_91630;3663938365367
 SP122;Linen shopping bag;Ivory;One Size;91632;91630;1644;;SP122_91632_91630;3663938365374
 SP122;Linen shopping bag;Jade Green;One Size;91633;91630;0;;SP122_91633_91630;3663938365381
@@ -15,7 +15,7 @@ SP122;Linen shopping bag;Pineapple;One Size;91635;91630;0;;SP122_91635_91630;366
 SP122;Linen shopping bag;Wet Sand;One Size;91636;91630;975;;SP122_91636_91630;3663938365411
 SP132;Jute shopping bag;Natural;One Size;91638;91637;39;;SP132_91638_91637;3663938365428
 SP140;Unisex scarf;Grey Circles;One Size;93568;93567;341;;SP140_93568_93567;3663639146159
-SP141;Unisex scarf;Marine Twill Stripes;One Size;93570;93569;363;;SP141_93570_93569;3663639146166
+SP141;Unisex scarf;Marine Twill Stripes;One Size;93570;93569;362;;SP141_93570_93569;3663639146166
 SP142;Unisex reversible scarf;Blue Stripes / Brown Herringbone;One Size;93572;93571;600;;SP142_93572_93571;3663639146173
 SP143;Unisex reversible scarf;Blue Patchwork / Blue Checkerboard;One Size;93574;93573;400;;SP143_93574_93573;3663639146180
 SP144;Unisex reversible scarf;Brown Patchwork / Brown Checkboard;One Size;93576;93575;672;;SP144_93576_93575;3663639146197
@@ -29,13 +29,13 @@ SP151;Unisex scarf;Urban Grey Stripes;One Size;93925;93924;658;;SP151_93925_9392
 SP152;Unisex scarf;Blue Checks;One Size;93936;93935;611;;SP152_93936_93935;3663639146272
 SP153;Unisex scarf;Green Sunburst;One Size;93938;93937;700;;SP153_93938_93937;3663639146289
 SP154;Unisex scarf;Olive Crosschecks Marine;One Size;93940;93939;749;;SP154_93940_93939;3663639146296
-SP155;Unisex scarf;Graphite Ink Stripes;One Size;93942;93941;300;;SP155_93942_93941;3663639146302
+SP155;Unisex scarf;Graphite Ink Stripes;One Size;93942;93941;299;;SP155_93942_93941;3663639146302
 SP156;Unisex scarf;Blue Floral Mozaic;One Size;93944;93943;706;;SP156_93944_93943;3663639146319
 SP157;Unisex scarf;Blue Garnet Flowers;One Size;93946;93945;677;;SP157_93946_93945;3663639146326
-SP158;Unisex scarf;Blue Dotted;One Size;93948;93947;1001;;SP158_93948_93947;3663639146333
-SP159;Unisex scarf;Grey Pixel Checks;One Size;93950;93949;537;;SP159_93950_93949;3663639146340
+SP158;Unisex scarf;Blue Dotted;One Size;93948;93947;1000;;SP158_93948_93947;3663639146333
+SP159;Unisex scarf;Grey Pixel Checks;One Size;93950;93949;536;;SP159_93950_93949;3663639146340
 SP160;Unisex scarf;Blue Floral Print;One Size;93952;93951;379;;SP160_93952_93951;3663639146357
-SP161;Unisex scarf;Blue Lines;One Size;93954;93953;859;;SP161_93954_93953;3663639146364
+SP161;Unisex scarf;Blue Lines;One Size;93954;93953;858;;SP161_93954_93953;3663639146364
 SP202;Men’s long sleeve linen polo shirt;Corde;M;13434;13430;0;SP202-CORDE-M-25;SP202_13434_13430;
 SP202;Men’s long sleeve linen polo shirt;Corde;L;13434;13431;0;SP202-CORDE-L-25;SP202_13434_13431;
 SP202;Men’s long sleeve linen polo shirt;Corde;XL;13434;13432;0;SP202-CORDE-XL-25;SP202_13434_13432;
@@ -278,7 +278,7 @@ SP306;Eco-friendly ladies' sleeveless t-shirt with shoulder pads;Black;XL;100420
 SP306;Eco-friendly ladies' sleeveless t-shirt with shoulder pads;Ivory;XS;100421;100415;143;;SP306_100421_100415;3663639151610
 SP306;Eco-friendly ladies' sleeveless t-shirt with shoulder pads;Ivory;S;100421;100416;317;;SP306_100421_100416;3663639151597
 SP306;Eco-friendly ladies' sleeveless t-shirt with shoulder pads;Ivory;M;100421;100417;325;;SP306_100421_100417;3663639151580
-SP306;Eco-friendly ladies' sleeveless t-shirt with shoulder pads;Ivory;L;100421;100418;106;;SP306_100421_100418;3663639151573
+SP306;Eco-friendly ladies' sleeveless t-shirt with shoulder pads;Ivory;L;100421;100418;105;;SP306_100421_100418;3663639151573
 SP306;Eco-friendly ladies' sleeveless t-shirt with shoulder pads;Ivory;XL;100421;100419;65;;SP306_100421_100419;3663639151603
 SP306;Eco-friendly ladies' sleeveless t-shirt with shoulder pads;Organic Khaki;XS;100422;100415;70;;SP306_100422_100415;3663639151665
 SP306;Eco-friendly ladies' sleeveless t-shirt with shoulder pads;Organic Khaki;S;100422;100416;254;;SP306_100422_100416;3663639151641
@@ -292,7 +292,7 @@ SP320;Men's linen t-shirt;Black;XL;92053;92050;264;;SP320_92053_92050;3663938679
 SP320;Men's linen t-shirt;Black;XXL;92053;92051;158;;SP320_92053_92051;3663938679136
 SP320;Men's linen t-shirt;Black;3XL;92053;92052;135;;SP320_92053_92052;3663938679181
 SP320;Men's linen t-shirt;Ivory;S;92054;92047;38;;SP320_92054_92047;3663938678948
-SP320;Men's linen t-shirt;Ivory;M;92054;92048;56;;SP320_92054_92048;3663938678993
+SP320;Men's linen t-shirt;Ivory;M;92054;92048;55;;SP320_92054_92048;3663938678993
 SP320;Men's linen t-shirt;Ivory;L;92054;92049;140;;SP320_92054_92049;3663938679044
 SP320;Men's linen t-shirt;Ivory;XL;92054;92050;173;;SP320_92054_92050;3663938679099
 SP320;Men's linen t-shirt;Ivory;XXL;92054;92051;137;;SP320_92054_92051;3663938679143
@@ -704,7 +704,7 @@ SP507;Men's linen washed effect mao collar shirt;Washed Organic Khaki;3XL;89408;
 SP508;Unisex sherpa dropped shoulders overshirt;Black;XS;94062;94055;198;;SP508_94062_94055;3663639145596
 SP508;Unisex sherpa dropped shoulders overshirt;Black;S;94062;94056;370;;SP508_94062_94056;3663639145572
 SP508;Unisex sherpa dropped shoulders overshirt;Black;M;94062;94057;633;;SP508_94062_94057;3663639145565
-SP508;Unisex sherpa dropped shoulders overshirt;Black;L;94062;94058;438;;SP508_94062_94058;3663639145558
+SP508;Unisex sherpa dropped shoulders overshirt;Black;L;94062;94058;437;;SP508_94062_94058;3663639145558
 SP508;Unisex sherpa dropped shoulders overshirt;Black;XL;94062;94059;126;;SP508_94062_94059;3663639145589
 SP508;Unisex sherpa dropped shoulders overshirt;Black;XXL;94062;94060;90;;SP508_94062_94060;3663639145602
 SP508;Unisex sherpa dropped shoulders overshirt;Black;3XL;94062;94061;135;;SP508_94062_94061;3663639145541
@@ -718,7 +718,7 @@ SP508;Unisex sherpa dropped shoulders overshirt;Forest Khaki;3XL;96277;94061;154
 SP508;Unisex sherpa dropped shoulders overshirt;Wet Sand;XS;96278;94055;82;;SP508_96278_94055;3663639149181
 SP508;Unisex sherpa dropped shoulders overshirt;Wet Sand;S;96278;94056;241;;SP508_96278_94056;3663639149167
 SP508;Unisex sherpa dropped shoulders overshirt;Wet Sand;M;96278;94057;571;;SP508_96278_94057;3663639149150
-SP508;Unisex sherpa dropped shoulders overshirt;Wet Sand;L;96278;94058;493;;SP508_96278_94058;3663639149143
+SP508;Unisex sherpa dropped shoulders overshirt;Wet Sand;L;96278;94058;492;;SP508_96278_94058;3663639149143
 SP508;Unisex sherpa dropped shoulders overshirt;Wet Sand;XL;96278;94059;258;;SP508_96278_94059;3663639149174
 SP508;Unisex sherpa dropped shoulders overshirt;Wet Sand;XXL;96278;94060;132;;SP508_96278_94060;3663639149198
 SP508;Unisex sherpa dropped shoulders overshirt;Wet Sand;3XL;96278;94061;177;;SP508_96278_94061;3663639149136
@@ -854,7 +854,7 @@ SP519;Eco-friendly men's washed effect corduroy overshirt;Washed Navy Blue;XL;89
 SP519;Eco-friendly men's washed effect corduroy overshirt;Washed Navy Blue;XXL;89440;89438;197;;SP519_89440_89438;3663639130035
 SP519;Eco-friendly men's washed effect corduroy overshirt;Washed Navy Blue;XS;89440;93458;139;;SP519_89440_93458;3663938626543
 SP519;Eco-friendly men's washed effect corduroy overshirt;Washed Navy Blue;3XL;89440;93459;69;;SP519_89440_93459;3663938626499
-SP519;Eco-friendly men's washed effect corduroy overshirt;Washed Pale Khaki;S;89441;89434;275;;SP519_89441_89434;3663639129923
+SP519;Eco-friendly men's washed effect corduroy overshirt;Washed Pale Khaki;S;89441;89434;274;;SP519_89441_89434;3663639129923
 SP519;Eco-friendly men's washed effect corduroy overshirt;Washed Pale Khaki;M;89441;89435;432;;SP519_89441_89435;3663639129954
 SP519;Eco-friendly men's washed effect corduroy overshirt;Washed Pale Khaki;L;89441;89436;465;;SP519_89441_89436;3663639129985
 SP519;Eco-friendly men's washed effect corduroy overshirt;Washed Pale Khaki;XL;89441;89437;310;;SP519_89441_89437;3663639130011
@@ -957,22 +957,22 @@ SP603;Men's sherpa vest;Forest Khaki;XXL;96279;94069;458;;SP603_96279_94069;3663
 SP603;Men's sherpa vest;Forest Khaki;3XL;96279;94070;156;;SP603_96279_94070;3663639149204
 SP603;Men's sherpa vest;Wet Sand;S;96280;94065;1162;;SP603_96280_94065;3663639149297
 SP603;Men's sherpa vest;Wet Sand;M;96280;94066;2349;;SP603_96280_94066;3663639149280
-SP603;Men's sherpa vest;Wet Sand;L;96280;94067;1393;;SP603_96280_94067;3663639149273
+SP603;Men's sherpa vest;Wet Sand;L;96280;94067;1394;;SP603_96280_94067;3663639149273
 SP603;Men's sherpa vest;Wet Sand;XL;96280;94068;833;;SP603_96280_94068;3663639149303
 SP603;Men's sherpa vest;Wet Sand;XXL;96280;94069;647;;SP603_96280_94069;3663639149310
 SP603;Men's sherpa vest;Wet Sand;3XL;96280;94070;256;;SP603_96280_94070;3663639149266
-SP604;Ladies' sherpa vest;Black;XS;94079;94074;190;;SP604_94079_94074;3663639145978
-SP604;Ladies' sherpa vest;Black;S;94079;94075;430;;SP604_94079_94075;3663639145954
-SP604;Ladies' sherpa vest;Black;M;94079;94076;335;;SP604_94079_94076;3663639145947
-SP604;Ladies' sherpa vest;Black;L;94079;94077;142;;SP604_94079_94077;3663639145930
+SP604;Ladies' sherpa vest;Black;XS;94079;94074;189;;SP604_94079_94074;3663639145978
+SP604;Ladies' sherpa vest;Black;S;94079;94075;429;;SP604_94079_94075;3663639145954
+SP604;Ladies' sherpa vest;Black;M;94079;94076;334;;SP604_94079_94076;3663639145947
+SP604;Ladies' sherpa vest;Black;L;94079;94077;139;;SP604_94079_94077;3663639145930
 SP604;Ladies' sherpa vest;Black;XL;94079;94078;93;;SP604_94079_94078;3663639145961
 SP604;Ladies' sherpa vest;Forest Khaki;XS;96281;94074;0;;SP604_96281_94074;3663639149365
-SP604;Ladies' sherpa vest;Forest Khaki;S;96281;94075;303;;SP604_96281_94075;3663639149341
-SP604;Ladies' sherpa vest;Forest Khaki;M;96281;94076;191;;SP604_96281_94076;3663639149334
+SP604;Ladies' sherpa vest;Forest Khaki;S;96281;94075;302;;SP604_96281_94075;3663639149341
+SP604;Ladies' sherpa vest;Forest Khaki;M;96281;94076;187;;SP604_96281_94076;3663639149334
 SP604;Ladies' sherpa vest;Forest Khaki;L;96281;94077;0;;SP604_96281_94077;3663639149327
 SP604;Ladies' sherpa vest;Forest Khaki;XL;96281;94078;89;;SP604_96281_94078;3663639149358
 SP604;Ladies' sherpa vest;Wet Sand;XS;96282;94074;0;;SP604_96282_94074;3663639149419
-SP604;Ladies' sherpa vest;Wet Sand;S;96282;94075;84;;SP604_96282_94075;3663639149396
+SP604;Ladies' sherpa vest;Wet Sand;S;96282;94075;78;;SP604_96282_94075;3663639149396
 SP604;Ladies' sherpa vest;Wet Sand;M;96282;94076;0;;SP604_96282_94076;3663639149389
 SP604;Ladies' sherpa vest;Wet Sand;L;96282;94077;0;;SP604_96282_94077;3663639149372
 SP604;Ladies' sherpa vest;Wet Sand;XL;96282;94078;0;;SP604_96282_94078;3663639149402
@@ -1237,7 +1237,7 @@ SP742;Eco-friendly men's corduroy shorts;Pale Khaki;48 FR;89490;89486;60;;SP742_
 SP742;Eco-friendly men's corduroy shorts;Pale Khaki;50 FR;89490;89487;82;;SP742_89490_89487;3663639130257
 SP743;Eco-friendly men's corduroy trousers;Dark camel;38 FR;89498;89491;313;;SP743_89498_89491;3663639130264
 SP743;Eco-friendly men's corduroy trousers;Dark camel;40 FR;89498;89492;452;;SP743_89498_89492;3663639130295
-SP743;Eco-friendly men's corduroy trousers;Dark camel;42 FR;89498;89493;537;;SP743_89498_89493;3663639130325
+SP743;Eco-friendly men's corduroy trousers;Dark camel;42 FR;89498;89493;536;;SP743_89498_89493;3663639130325
 SP743;Eco-friendly men's corduroy trousers;Dark camel;44 FR;89498;89494;310;;SP743_89498_89494;3663639130356
 SP743;Eco-friendly men's corduroy trousers;Dark camel;46 FR;89498;89495;216;;SP743_89498_89495;3663639130387
 SP743;Eco-friendly men's corduroy trousers;Dark camel;48 FR;89498;89496;117;;SP743_89498_89496;3663639130417
@@ -1251,7 +1251,7 @@ SP743;Eco-friendly men's corduroy trousers;Navy Blue;48 FR;89499;89496;141;;SP74
 SP743;Eco-friendly men's corduroy trousers;Navy Blue;50 FR;89499;89497;130;;SP743_89499_89497;3663639130455
 SP743;Eco-friendly men's corduroy trousers;Pale Khaki;38 FR;89500;89491;336;;SP743_89500_89491;3663639130288
 SP743;Eco-friendly men's corduroy trousers;Pale Khaki;40 FR;89500;89492;489;;SP743_89500_89492;3663639130318
-SP743;Eco-friendly men's corduroy trousers;Pale Khaki;42 FR;89500;89493;531;;SP743_89500_89493;3663639130349
+SP743;Eco-friendly men's corduroy trousers;Pale Khaki;42 FR;89500;89493;530;;SP743_89500_89493;3663639130349
 SP743;Eco-friendly men's corduroy trousers;Pale Khaki;44 FR;89500;89494;340;;SP743_89500_89494;3663639130370
 SP743;Eco-friendly men's corduroy trousers;Pale Khaki;46 FR;89500;89495;217;;SP743_89500_89495;3663639130400
 SP743;Eco-friendly men's corduroy trousers;Pale Khaki;48 FR;89500;89496;139;;SP743_89500_89496;3663639130431
@@ -1379,25 +1379,25 @@ SP800;Unisex socks;White;43/45 EU;92282;92246;0;;SP800_92282_92246;3663938283258
 SP900;Eco-friendly Men's Round Neck Jumper;Black;S;93546;93540;110;;SP900_93546_93540;3663938718576
 SP900;Eco-friendly Men's Round Neck Jumper;Black;M;93546;93541;248;;SP900_93546_93541;3663938718613
 SP900;Eco-friendly Men's Round Neck Jumper;Black;L;93546;93542;423;;SP900_93546_93542;3663938718651
-SP900;Eco-friendly Men's Round Neck Jumper;Black;XL;93546;93543;228;;SP900_93546_93543;3663938718699
+SP900;Eco-friendly Men's Round Neck Jumper;Black;XL;93546;93543;227;;SP900_93546_93543;3663938718699
 SP900;Eco-friendly Men's Round Neck Jumper;Black;XXL;93546;93544;147;;SP900_93546_93544;3663938718736
 SP900;Eco-friendly Men's Round Neck Jumper;Black;3XL;93546;93545;46;;SP900_93546_93545;3663938719108
 SP900;Eco-friendly Men's Round Neck Jumper;Navy Blue;S;93547;93540;88;;SP900_93547_93540;3663938718583
 SP900;Eco-friendly Men's Round Neck Jumper;Navy Blue;M;93547;93541;118;;SP900_93547_93541;3663938718620
 SP900;Eco-friendly Men's Round Neck Jumper;Navy Blue;L;93547;93542;201;;SP900_93547_93542;3663938718668
-SP900;Eco-friendly Men's Round Neck Jumper;Navy Blue;XL;93547;93543;179;;SP900_93547_93543;3663938718705
+SP900;Eco-friendly Men's Round Neck Jumper;Navy Blue;XL;93547;93543;178;;SP900_93547_93543;3663938718705
 SP900;Eco-friendly Men's Round Neck Jumper;Navy Blue;XXL;93547;93544;93;;SP900_93547_93544;3663938718743
 SP900;Eco-friendly Men's Round Neck Jumper;Navy Blue;3XL;93547;93545;27;;SP900_93547_93545;3663938719115
 SP900;Eco-friendly Men's Round Neck Jumper;Organic Khaki;S;93548;93540;51;;SP900_93548_93540;3663938718590
 SP900;Eco-friendly Men's Round Neck Jumper;Organic Khaki;M;93548;93541;221;;SP900_93548_93541;3663938718637
 SP900;Eco-friendly Men's Round Neck Jumper;Organic Khaki;L;93548;93542;298;;SP900_93548_93542;3663938718675
-SP900;Eco-friendly Men's Round Neck Jumper;Organic Khaki;XL;93548;93543;173;;SP900_93548_93543;3663938718712
+SP900;Eco-friendly Men's Round Neck Jumper;Organic Khaki;XL;93548;93543;172;;SP900_93548_93543;3663938718712
 SP900;Eco-friendly Men's Round Neck Jumper;Organic Khaki;XXL;93548;93544;65;;SP900_93548_93544;3663938718750
 SP900;Eco-friendly Men's Round Neck Jumper;Organic Khaki;3XL;93548;93545;45;;SP900_93548_93545;3663938719122
 SP900;Eco-friendly Men's Round Neck Jumper;Wet Sand;S;93549;93540;306;;SP900_93549_93540;3663938718606
 SP900;Eco-friendly Men's Round Neck Jumper;Wet Sand;M;93549;93541;387;;SP900_93549_93541;3663938718644
 SP900;Eco-friendly Men's Round Neck Jumper;Wet Sand;L;93549;93542;284;;SP900_93549_93542;3663938718682
-SP900;Eco-friendly Men's Round Neck Jumper;Wet Sand;XL;93549;93543;125;;SP900_93549_93543;3663938718729
+SP900;Eco-friendly Men's Round Neck Jumper;Wet Sand;XL;93549;93543;124;;SP900_93549_93543;3663938718729
 SP900;Eco-friendly Men's Round Neck Jumper;Wet Sand;XXL;93549;93544;68;;SP900_93549_93544;3663938718767
 SP900;Eco-friendly Men's Round Neck Jumper;Wet Sand;3XL;93549;93545;75;;SP900_93549_93545;3663938719139
 SP901;Men's jumper with polo collar;Ivory;S;94220;94215;101;;SP901_94220_94215;3663938718286
