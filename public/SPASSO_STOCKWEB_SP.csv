@@ -1,5 +1,5 @@
 REF;DESIGNATION;COLOR;SIZE;COLOR CODE;SIZE CODE;QUANTITY;BARCODE;SKU;GS1_EAN13
-SP100;Striped Fouta;Olive Green Heather;One Size;96244;96243;1916;;SP100_96244_96243;3663639149631
+SP100;Striped Fouta;Olive Green Heather;One Size;96244;96243;1914;;SP100_96244_96243;3663639149631
 SP112;Unisex Wool Scarf;Beige Cream;One Size;102102;102101;0;;SP112_102102_102101;3663639727808
 SP112;Unisex Wool Scarf;Black;One Size;102103;102101;0;;SP112_102103_102101;3663639727815
 SP112;Unisex Wool Scarf;Moon Grey Heather;One Size;102104;102101;0;;SP112_102104_102101;3663639727822
@@ -14,9 +14,9 @@ SP122;Linen shopping bag;Petal Rose;One Size;91634;91630;27;;SP122_91634_91630;3
 SP122;Linen shopping bag;Pineapple;One Size;91635;91630;0;;SP122_91635_91630;3663938365404
 SP122;Linen shopping bag;Wet Sand;One Size;91636;91630;975;;SP122_91636_91630;3663938365411
 SP132;Jute shopping bag;Natural;One Size;91638;91637;38;;SP132_91638_91637;3663938365428
-SP140;Unisex scarf;Grey Circles;One Size;93568;93567;339;;SP140_93568_93567;3663639146159
-SP141;Unisex scarf;Marine Twill Stripes;One Size;93570;93569;359;;SP141_93570_93569;3663639146166
-SP142;Unisex reversible scarf;Blue Stripes / Brown Herringbone;One Size;93572;93571;581;;SP142_93572_93571;3663639146173
+SP140;Unisex scarf;Grey Circles;One Size;93568;93567;338;;SP140_93568_93567;3663639146159
+SP141;Unisex scarf;Marine Twill Stripes;One Size;93570;93569;357;;SP141_93570_93569;3663639146166
+SP142;Unisex reversible scarf;Blue Stripes / Brown Herringbone;One Size;93572;93571;580;;SP142_93572_93571;3663639146173
 SP143;Unisex reversible scarf;Blue Patchwork / Blue Checkerboard;One Size;93574;93573;393;;SP143_93574_93573;3663639146180
 SP144;Unisex reversible scarf;Brown Patchwork / Brown Checkboard;One Size;93576;93575;662;;SP144_93576_93575;3663639146197
 SP145;Unisex scarf;White Floral Blue;One Size;93578;93577;645;;SP145_93578_93577;3663639146203
@@ -33,7 +33,7 @@ SP155;Unisex scarf;Graphite Ink Stripes;One Size;93942;93941;284;;SP155_93942_93
 SP156;Unisex scarf;Blue Floral Mozaic;One Size;93944;93943;699;;SP156_93944_93943;3663639146319
 SP157;Unisex scarf;Blue Garnet Flowers;One Size;93946;93945;666;;SP157_93946_93945;3663639146326
 SP158;Unisex scarf;Blue Dotted;One Size;93948;93947;991;;SP158_93948_93947;3663639146333
-SP159;Unisex scarf;Grey Pixel Checks;One Size;93950;93949;430;;SP159_93950_93949;3663639146340
+SP159;Unisex scarf;Grey Pixel Checks;One Size;93950;93949;429;;SP159_93950_93949;3663639146340
 SP160;Unisex scarf;Blue Floral Print;One Size;93952;93951;379;;SP160_93952_93951;3663639146357
 SP161;Unisex scarf;Blue Lines;One Size;93954;93953;851;;SP161_93954_93953;3663639146364
 SP202;Men’s long sleeve linen polo shirt;Corde;M;13434;13430;0;SP202-CORDE-M-25;SP202_13434_13430;
@@ -84,7 +84,7 @@ SP203;Eco-friendly men's knitted polo shirt;Almond Green;XL;88703;13098;88;;SP20
 SP203;Eco-friendly men's knitted polo shirt;Almond Green;XXL;88703;13099;0;;SP203_88703_13099;3663938621890
 SP203;Eco-friendly men's knitted polo shirt;Almond Green;S;88703;88702;13;;SP203_88703_88702;3663938621906
 SP203;Eco-friendly men's knitted polo shirt;Navy Blue;M;88704;13096;62;;SP203_88704_13096;3663938621913
-SP203;Eco-friendly men's knitted polo shirt;Navy Blue;L;88704;13097;19;;SP203_88704_13097;3663938621920
+SP203;Eco-friendly men's knitted polo shirt;Navy Blue;L;88704;13097;18;;SP203_88704_13097;3663938621920
 SP203;Eco-friendly men's knitted polo shirt;Navy Blue;XL;88704;13098;22;;SP203_88704_13098;3663938621937
 SP203;Eco-friendly men's knitted polo shirt;Navy Blue;XXL;88704;13099;66;;SP203_88704_13099;3663938621944
 SP203;Eco-friendly men's knitted polo shirt;Navy Blue;S;88704;88702;30;;SP203_88704_88702;3663938621951
@@ -99,7 +99,7 @@ SP203;Eco-friendly men's knitted polo shirt;Organic Khaki;XL;90970;13098;14;;SP2
 SP203;Eco-friendly men's knitted polo shirt;Organic Khaki;XXL;90970;13099;0;;SP203_90970_13099;3663938662619
 SP203;Eco-friendly men's knitted polo shirt;Organic Khaki;S;90970;88702;0;;SP203_90970_88702;3663938662626
 SP203;Eco-friendly men's knitted polo shirt;Wet Sand;M;90971;13096;45;;SP203_90971_13096;3663938662633
-SP203;Eco-friendly men's knitted polo shirt;Wet Sand;L;90971;13097;42;;SP203_90971_13097;3663938662640
+SP203;Eco-friendly men's knitted polo shirt;Wet Sand;L;90971;13097;41;;SP203_90971_13097;3663938662640
 SP203;Eco-friendly men's knitted polo shirt;Wet Sand;XL;90971;13098;45;;SP203_90971_13098;3663938662657
 SP203;Eco-friendly men's knitted polo shirt;Wet Sand;XXL;90971;13099;0;;SP203_90971_13099;3663938662664
 SP203;Eco-friendly men's knitted polo shirt;Wet Sand;S;90971;88702;0;;SP203_90971_88702;3663938662671
@@ -144,9 +144,9 @@ SP220;Men’s linen polo shirt;Cool Blue;XL;92026;92022;287;;SP220_92026_92022;366
 SP220;Men’s linen polo shirt;Cool Blue;XXL;92026;92023;68;;SP220_92026_92023;3663938678146
 SP220;Men’s linen polo shirt;Cool Blue;3XL;92026;92024;84;;SP220_92026_92024;3663938678238
 SP220;Men’s linen polo shirt;Ivory;S;92027;92019;155;;SP220_92027_92019;3663938677798
-SP220;Men’s linen polo shirt;Ivory;M;92027;92020;563;;SP220_92027_92020;3663938677880
-SP220;Men’s linen polo shirt;Ivory;L;92027;92021;304;;SP220_92027_92021;3663938677972
-SP220;Men’s linen polo shirt;Ivory;XL;92027;92022;396;;SP220_92027_92022;3663938678061
+SP220;Men’s linen polo shirt;Ivory;M;92027;92020;560;;SP220_92027_92020;3663938677880
+SP220;Men’s linen polo shirt;Ivory;L;92027;92021;303;;SP220_92027_92021;3663938677972
+SP220;Men’s linen polo shirt;Ivory;XL;92027;92022;394;;SP220_92027_92022;3663938678061
 SP220;Men’s linen polo shirt;Ivory;XXL;92027;92023;230;;SP220_92027_92023;3663938678153
 SP220;Men’s linen polo shirt;Ivory;3XL;92027;92024;127;;SP220_92027_92024;3663938678245
 SP220;Men’s linen polo shirt;Light Olive Green;S;92028;92019;78;;SP220_92028_92019;3663938677804
@@ -155,17 +155,17 @@ SP220;Men’s linen polo shirt;Light Olive Green;L;92028;92021;349;;SP220_92028_92
 SP220;Men’s linen polo shirt;Light Olive Green;XL;92028;92022;277;;SP220_92028_92022;3663938678078
 SP220;Men’s linen polo shirt;Light Olive Green;XXL;92028;92023;187;;SP220_92028_92023;3663938678160
 SP220;Men’s linen polo shirt;Light Olive Green;3XL;92028;92024;167;;SP220_92028_92024;3663938678252
-SP220;Men’s linen polo shirt;Navy Blue;S;92029;92019;163;;SP220_92029_92019;3663938677811
-SP220;Men’s linen polo shirt;Navy Blue;M;92029;92020;318;;SP220_92029_92020;3663938677903
-SP220;Men’s linen polo shirt;Navy Blue;L;92029;92021;155;;SP220_92029_92021;3663938677996
-SP220;Men’s linen polo shirt;Navy Blue;XL;92029;92022;86;;SP220_92029_92022;3663938678085
-SP220;Men’s linen polo shirt;Navy Blue;XXL;92029;92023;116;;SP220_92029_92023;3663938678177
+SP220;Men’s linen polo shirt;Navy Blue;S;92029;92019;162;;SP220_92029_92019;3663938677811
+SP220;Men’s linen polo shirt;Navy Blue;M;92029;92020;316;;SP220_92029_92020;3663938677903
+SP220;Men’s linen polo shirt;Navy Blue;L;92029;92021;153;;SP220_92029_92021;3663938677996
+SP220;Men’s linen polo shirt;Navy Blue;XL;92029;92022;84;;SP220_92029_92022;3663938678085
+SP220;Men’s linen polo shirt;Navy Blue;XXL;92029;92023;115;;SP220_92029_92023;3663938678177
 SP220;Men’s linen polo shirt;Navy Blue;3XL;92029;92024;63;;SP220_92029_92024;3663938678269
-SP220;Men’s linen polo shirt;Organic Khaki;S;92030;92019;195;;SP220_92030_92019;3663938677828
-SP220;Men’s linen polo shirt;Organic Khaki;M;92030;92020;419;;SP220_92030_92020;3663938677910
-SP220;Men’s linen polo shirt;Organic Khaki;L;92030;92021;250;;SP220_92030_92021;3663938678009
-SP220;Men’s linen polo shirt;Organic Khaki;XL;92030;92022;221;;SP220_92030_92022;3663938678092
-SP220;Men’s linen polo shirt;Organic Khaki;XXL;92030;92023;121;;SP220_92030_92023;3663938678184
+SP220;Men’s linen polo shirt;Organic Khaki;S;92030;92019;194;;SP220_92030_92019;3663938677828
+SP220;Men’s linen polo shirt;Organic Khaki;M;92030;92020;417;;SP220_92030_92020;3663938677910
+SP220;Men’s linen polo shirt;Organic Khaki;L;92030;92021;248;;SP220_92030_92021;3663938678009
+SP220;Men’s linen polo shirt;Organic Khaki;XL;92030;92022;219;;SP220_92030_92022;3663938678092
+SP220;Men’s linen polo shirt;Organic Khaki;XXL;92030;92023;120;;SP220_92030_92023;3663938678184
 SP220;Men’s linen polo shirt;Organic Khaki;3XL;92030;92024;137;;SP220_92030_92024;3663938678276
 SP220;Men’s linen polo shirt;Peacock Blue;S;92031;92019;205;;SP220_92031_92019;3663938677835
 SP220;Men’s linen polo shirt;Peacock Blue;M;92031;92020;310;;SP220_92031_92020;3663938677927
@@ -173,11 +173,11 @@ SP220;Men’s linen polo shirt;Peacock Blue;L;92031;92021;215;;SP220_92031_92021;3
 SP220;Men’s linen polo shirt;Peacock Blue;XL;92031;92022;144;;SP220_92031_92022;3663938678108
 SP220;Men’s linen polo shirt;Peacock Blue;XXL;92031;92023;104;;SP220_92031_92023;3663938678191
 SP220;Men’s linen polo shirt;Peacock Blue;3XL;92031;92024;105;;SP220_92031_92024;3663938678283
-SP220;Men’s linen polo shirt;Stone Grey;S;92032;92019;178;;SP220_92032_92019;3663938677842
-SP220;Men’s linen polo shirt;Stone Grey;M;92032;92020;484;;SP220_92032_92020;3663938677934
-SP220;Men’s linen polo shirt;Stone Grey;L;92032;92021;489;;SP220_92032_92021;3663938678023
-SP220;Men’s linen polo shirt;Stone Grey;XL;92032;92022;365;;SP220_92032_92022;3663938678115
-SP220;Men’s linen polo shirt;Stone Grey;XXL;92032;92023;72;;SP220_92032_92023;3663938678207
+SP220;Men’s linen polo shirt;Stone Grey;S;92032;92019;177;;SP220_92032_92019;3663938677842
+SP220;Men’s linen polo shirt;Stone Grey;M;92032;92020;482;;SP220_92032_92020;3663938677934
+SP220;Men’s linen polo shirt;Stone Grey;L;92032;92021;487;;SP220_92032_92021;3663938678023
+SP220;Men’s linen polo shirt;Stone Grey;XL;92032;92022;363;;SP220_92032_92022;3663938678115
+SP220;Men’s linen polo shirt;Stone Grey;XXL;92032;92023;71;;SP220_92032_92023;3663938678207
 SP220;Men’s linen polo shirt;Stone Grey;3XL;92032;92024;126;;SP220_92032_92024;3663938678290
 SP220;Men’s linen polo shirt;Wet Sand;S;92033;92019;112;;SP220_92033_92019;3663938677859
 SP220;Men’s linen polo shirt;Wet Sand;M;92033;92020;419;;SP220_92033_92020;3663938677941
@@ -190,8 +190,8 @@ SP221;Ladies’ linen polo shirt;Black;S;92038;92035;517;;SP221_92038_92035;366393
 SP221;Ladies’ linen polo shirt;Black;M;92038;92036;518;;SP221_92038_92036;3663938678771
 SP221;Ladies’ linen polo shirt;Black;L;92038;92037;377;;SP221_92038_92037;3663938678856
 SP221;Ladies’ linen polo shirt;Ivory;XS;92040;92034;57;;SP221_92040_92034;3663938678627
-SP221;Ladies’ linen polo shirt;Ivory;S;92040;92035;142;;SP221_92040_92035;3663938678702
-SP221;Ladies’ linen polo shirt;Ivory;M;92040;92036;48;;SP221_92040_92036;3663938678788
+SP221;Ladies’ linen polo shirt;Ivory;S;92040;92035;140;;SP221_92040_92035;3663938678702
+SP221;Ladies’ linen polo shirt;Ivory;M;92040;92036;47;;SP221_92040_92036;3663938678788
 SP221;Ladies’ linen polo shirt;Ivory;L;92040;92037;95;;SP221_92040_92037;3663938678863
 SP221;Ladies’ linen polo shirt;Light Olive Green;XS;92041;92034;213;;SP221_92041_92034;3663938678634
 SP221;Ladies’ linen polo shirt;Light Olive Green;S;92041;92035;525;;SP221_92041_92035;3663938678719
@@ -240,8 +240,8 @@ SP229;Eco-friendly men's Terry Towel polo shirt;White;XXL;94231;94227;20;;SP229_
 SP303;Eco-friendly men's dropped shoulders raw edge collar slub t-Shirt;Navy Blue;S;93556;93550;407;;SP303_93556_93550;3663938718774
 SP303;Eco-friendly men's dropped shoulders raw edge collar slub t-Shirt;Navy Blue;M;93556;93551;806;;SP303_93556_93551;3663938718804
 SP303;Eco-friendly men's dropped shoulders raw edge collar slub t-Shirt;Navy Blue;L;93556;93552;942;;SP303_93556_93552;3663938718835
-SP303;Eco-friendly men's dropped shoulders raw edge collar slub t-Shirt;Navy Blue;XL;93556;93553;1005;;SP303_93556_93553;3663938718866
-SP303;Eco-friendly men's dropped shoulders raw edge collar slub t-Shirt;Navy Blue;XXL;93556;93554;202;;SP303_93556_93554;3663938718897
+SP303;Eco-friendly men's dropped shoulders raw edge collar slub t-Shirt;Navy Blue;XL;93556;93553;1004;;SP303_93556_93553;3663938718866
+SP303;Eco-friendly men's dropped shoulders raw edge collar slub t-Shirt;Navy Blue;XXL;93556;93554;201;;SP303_93556_93554;3663938718897
 SP303;Eco-friendly men's dropped shoulders raw edge collar slub t-Shirt;Navy Blue;3XL;93556;93555;74;;SP303_93556_93555;3663938718927
 SP303;Eco-friendly men's dropped shoulders raw edge collar slub t-Shirt;Tender Green;S;93557;93550;352;;SP303_93557_93550;3663938718781
 SP303;Eco-friendly men's dropped shoulders raw edge collar slub t-Shirt;Tender Green;M;93557;93551;670;;SP303_93557_93551;3663938718811
@@ -270,26 +270,26 @@ SP304;Eco-friendly ladies' oversize slub t-shirt;White;S;93566;93560;892;;SP304_
 SP304;Eco-friendly ladies' oversize slub t-shirt;White;M;93566;93561;751;;SP304_93566_93561;3663938719030
 SP304;Eco-friendly ladies' oversize slub t-shirt;White;L;93566;93562;234;;SP304_93566_93562;3663938719061
 SP304;Eco-friendly ladies' oversize slub t-shirt;White;XL;93566;93563;244;;SP304_93566_93563;3663938719092
-SP306;Eco-friendly ladies' sleeveless t-shirt with shoulder pads;Black;XS;100420;100415;74;;SP306_100420_100415;3663639151566
-SP306;Eco-friendly ladies' sleeveless t-shirt with shoulder pads;Black;S;100420;100416;220;;SP306_100420_100416;3663639151542
+SP306;Eco-friendly ladies' sleeveless t-shirt with shoulder pads;Black;XS;100420;100415;73;;SP306_100420_100415;3663639151566
+SP306;Eco-friendly ladies' sleeveless t-shirt with shoulder pads;Black;S;100420;100416;218;;SP306_100420_100416;3663639151542
 SP306;Eco-friendly ladies' sleeveless t-shirt with shoulder pads;Black;M;100420;100417;219;;SP306_100420_100417;3663639151535
 SP306;Eco-friendly ladies' sleeveless t-shirt with shoulder pads;Black;L;100420;100418;34;;SP306_100420_100418;3663639151528
 SP306;Eco-friendly ladies' sleeveless t-shirt with shoulder pads;Black;XL;100420;100419;4;;SP306_100420_100419;3663639151559
 SP306;Eco-friendly ladies' sleeveless t-shirt with shoulder pads;Ivory;XS;100421;100415;134;;SP306_100421_100415;3663639151610
-SP306;Eco-friendly ladies' sleeveless t-shirt with shoulder pads;Ivory;S;100421;100416;304;;SP306_100421_100416;3663639151597
+SP306;Eco-friendly ladies' sleeveless t-shirt with shoulder pads;Ivory;S;100421;100416;303;;SP306_100421_100416;3663639151597
 SP306;Eco-friendly ladies' sleeveless t-shirt with shoulder pads;Ivory;M;100421;100417;309;;SP306_100421_100417;3663639151580
 SP306;Eco-friendly ladies' sleeveless t-shirt with shoulder pads;Ivory;L;100421;100418;91;;SP306_100421_100418;3663639151573
 SP306;Eco-friendly ladies' sleeveless t-shirt with shoulder pads;Ivory;XL;100421;100419;65;;SP306_100421_100419;3663639151603
 SP306;Eco-friendly ladies' sleeveless t-shirt with shoulder pads;Organic Khaki;XS;100422;100415;70;;SP306_100422_100415;3663639151665
 SP306;Eco-friendly ladies' sleeveless t-shirt with shoulder pads;Organic Khaki;S;100422;100416;250;;SP306_100422_100416;3663639151641
 SP306;Eco-friendly ladies' sleeveless t-shirt with shoulder pads;Organic Khaki;M;100422;100417;264;;SP306_100422_100417;3663639151634
-SP306;Eco-friendly ladies' sleeveless t-shirt with shoulder pads;Organic Khaki;L;100422;100418;67;;SP306_100422_100418;3663639151627
-SP306;Eco-friendly ladies' sleeveless t-shirt with shoulder pads;Organic Khaki;XL;100422;100419;10;;SP306_100422_100419;3663639151658
-SP320;Men's linen t-shirt;Black;S;92053;92047;141;;SP320_92053_92047;3663938678931
-SP320;Men's linen t-shirt;Black;M;92053;92048;254;;SP320_92053_92048;3663938678986
-SP320;Men's linen t-shirt;Black;L;92053;92049;396;;SP320_92053_92049;3663938679037
-SP320;Men's linen t-shirt;Black;XL;92053;92050;262;;SP320_92053_92050;3663938679082
-SP320;Men's linen t-shirt;Black;XXL;92053;92051;156;;SP320_92053_92051;3663938679136
+SP306;Eco-friendly ladies' sleeveless t-shirt with shoulder pads;Organic Khaki;L;100422;100418;65;;SP306_100422_100418;3663639151627
+SP306;Eco-friendly ladies' sleeveless t-shirt with shoulder pads;Organic Khaki;XL;100422;100419;9;;SP306_100422_100419;3663639151658
+SP320;Men's linen t-shirt;Black;S;92053;92047;140;;SP320_92053_92047;3663938678931
+SP320;Men's linen t-shirt;Black;M;92053;92048;252;;SP320_92053_92048;3663938678986
+SP320;Men's linen t-shirt;Black;L;92053;92049;394;;SP320_92053_92049;3663938679037
+SP320;Men's linen t-shirt;Black;XL;92053;92050;260;;SP320_92053_92050;3663938679082
+SP320;Men's linen t-shirt;Black;XXL;92053;92051;155;;SP320_92053_92051;3663938679136
 SP320;Men's linen t-shirt;Black;3XL;92053;92052;135;;SP320_92053_92052;3663938679181
 SP320;Men's linen t-shirt;Ivory;S;92054;92047;36;;SP320_92054_92047;3663938678948
 SP320;Men's linen t-shirt;Ivory;M;92054;92048;50;;SP320_92054_92048;3663938678993
@@ -309,17 +309,17 @@ SP320;Men's linen t-shirt;Navy Blue;L;92056;92049;369;;SP320_92056_92049;3663938
 SP320;Men's linen t-shirt;Navy Blue;XL;92056;92050;316;;SP320_92056_92050;3663938679105
 SP320;Men's linen t-shirt;Navy Blue;XXL;92056;92051;183;;SP320_92056_92051;3663938679150
 SP320;Men's linen t-shirt;Navy Blue;3XL;92056;92052;80;;SP320_92056_92052;3663938679204
-SP320;Men's linen t-shirt;Organic Khaki;S;92057;92047;27;;SP320_92057_92047;3663938678962
-SP320;Men's linen t-shirt;Organic Khaki;M;92057;92048;160;;SP320_92057_92048;3663938679013
-SP320;Men's linen t-shirt;Organic Khaki;L;92057;92049;165;;SP320_92057_92049;3663938679068
-SP320;Men's linen t-shirt;Organic Khaki;XL;92057;92050;46;;SP320_92057_92050;3663938679112
-SP320;Men's linen t-shirt;Organic Khaki;XXL;92057;92051;39;;SP320_92057_92051;3663938679167
+SP320;Men's linen t-shirt;Organic Khaki;S;92057;92047;26;;SP320_92057_92047;3663938678962
+SP320;Men's linen t-shirt;Organic Khaki;M;92057;92048;158;;SP320_92057_92048;3663938679013
+SP320;Men's linen t-shirt;Organic Khaki;L;92057;92049;163;;SP320_92057_92049;3663938679068
+SP320;Men's linen t-shirt;Organic Khaki;XL;92057;92050;44;;SP320_92057_92050;3663938679112
+SP320;Men's linen t-shirt;Organic Khaki;XXL;92057;92051;38;;SP320_92057_92051;3663938679167
 SP320;Men's linen t-shirt;Organic Khaki;3XL;92057;92052;101;;SP320_92057_92052;3663938679211
-SP320;Men's linen t-shirt;Peacock Blue;S;92058;92047;102;;SP320_92058_92047;3663938678979
-SP320;Men's linen t-shirt;Peacock Blue;M;92058;92048;112;;SP320_92058_92048;3663938679020
-SP320;Men's linen t-shirt;Peacock Blue;L;92058;92049;55;;SP320_92058_92049;3663938679075
-SP320;Men's linen t-shirt;Peacock Blue;XL;92058;92050;44;;SP320_92058_92050;3663938679129
-SP320;Men's linen t-shirt;Peacock Blue;XXL;92058;92051;45;;SP320_92058_92051;3663938679174
+SP320;Men's linen t-shirt;Peacock Blue;S;92058;92047;101;;SP320_92058_92047;3663938678979
+SP320;Men's linen t-shirt;Peacock Blue;M;92058;92048;110;;SP320_92058_92048;3663938679020
+SP320;Men's linen t-shirt;Peacock Blue;L;92058;92049;52;;SP320_92058_92049;3663938679075
+SP320;Men's linen t-shirt;Peacock Blue;XL;92058;92050;42;;SP320_92058_92050;3663938679129
+SP320;Men's linen t-shirt;Peacock Blue;XXL;92058;92051;44;;SP320_92058_92051;3663938679174
 SP320;Men's linen t-shirt;Peacock Blue;3XL;92058;92052;70;;SP320_92058_92052;3663938679228
 SP320;Men's linen t-shirt;Stone Grey;S;92059;92047;;;SP320_92059_92047;3663938613505
 SP320;Men's linen t-shirt;Stone Grey;M;92059;92048;;;SP320_92059_92048;3663938613499
@@ -406,43 +406,43 @@ SP343;Ladies' linen tank top;Organic Khaki;M;91712;91707;118;;SP343_91712_91707;
 SP343;Ladies' linen tank top;Organic Khaki;L;91712;91708;76;;SP343_91712_91708;3663938621357
 SP343;Ladies' linen tank top;Organic Khaki;XL;91712;91709;46;;SP343_91712_91709;3663938621388
 SP403;Unisex sherpa dropped shoulders quarter zip sweatshirt;Black;XS;96264;96257;362;;SP403_96264_96257;3663639145176
-SP403;Unisex sherpa dropped shoulders quarter zip sweatshirt;Black;S;96264;96258;766;;SP403_96264_96258;3663639145152
-SP403;Unisex sherpa dropped shoulders quarter zip sweatshirt;Black;M;96264;96259;1334;;SP403_96264_96259;3663639145145
+SP403;Unisex sherpa dropped shoulders quarter zip sweatshirt;Black;S;96264;96258;765;;SP403_96264_96258;3663639145152
+SP403;Unisex sherpa dropped shoulders quarter zip sweatshirt;Black;M;96264;96259;1333;;SP403_96264_96259;3663639145145
 SP403;Unisex sherpa dropped shoulders quarter zip sweatshirt;Black;L;96264;96260;1104;;SP403_96264_96260;3663639145138
 SP403;Unisex sherpa dropped shoulders quarter zip sweatshirt;Black;XL;96264;96261;554;;SP403_96264_96261;3663639145169
 SP403;Unisex sherpa dropped shoulders quarter zip sweatshirt;Black;XXL;96264;96262;218;;SP403_96264_96262;3663639145183
 SP403;Unisex sherpa dropped shoulders quarter zip sweatshirt;Black;3XL;96264;96263;170;;SP403_96264_96263;3663639145121
 SP403;Unisex sherpa dropped shoulders quarter zip sweatshirt;Forest Khaki;XS;96265;96257;198;;SP403_96265_96257;3663639148832
-SP403;Unisex sherpa dropped shoulders quarter zip sweatshirt;Forest Khaki;S;96265;96258;365;;SP403_96265_96258;3663639148818
+SP403;Unisex sherpa dropped shoulders quarter zip sweatshirt;Forest Khaki;S;96265;96258;364;;SP403_96265_96258;3663639148818
 SP403;Unisex sherpa dropped shoulders quarter zip sweatshirt;Forest Khaki;M;96265;96259;884;;SP403_96265_96259;3663639148801
 SP403;Unisex sherpa dropped shoulders quarter zip sweatshirt;Forest Khaki;L;96265;96260;721;;SP403_96265_96260;3663639148795
 SP403;Unisex sherpa dropped shoulders quarter zip sweatshirt;Forest Khaki;XL;96265;96261;337;;SP403_96265_96261;3663639148825
 SP403;Unisex sherpa dropped shoulders quarter zip sweatshirt;Forest Khaki;XXL;96265;96262;145;;SP403_96265_96262;3663639148849
 SP403;Unisex sherpa dropped shoulders quarter zip sweatshirt;Forest Khaki;3XL;96265;96263;120;;SP403_96265_96263;3663639148788
 SP403;Unisex sherpa dropped shoulders quarter zip sweatshirt;Wet Sand;XS;96268;96257;366;;SP403_96268_96257;3663639148900
-SP403;Unisex sherpa dropped shoulders quarter zip sweatshirt;Wet Sand;S;96268;96258;819;;SP403_96268_96258;3663639148887
+SP403;Unisex sherpa dropped shoulders quarter zip sweatshirt;Wet Sand;S;96268;96258;818;;SP403_96268_96258;3663639148887
 SP403;Unisex sherpa dropped shoulders quarter zip sweatshirt;Wet Sand;M;96268;96259;1228;;SP403_96268_96259;3663639148870
 SP403;Unisex sherpa dropped shoulders quarter zip sweatshirt;Wet Sand;L;96268;96260;1022;;SP403_96268_96260;3663639148863
 SP403;Unisex sherpa dropped shoulders quarter zip sweatshirt;Wet Sand;XL;96268;96261;533;;SP403_96268_96261;3663639148894
 SP403;Unisex sherpa dropped shoulders quarter zip sweatshirt;Wet Sand;XXL;96268;96262;333;;SP403_96268_96262;3663639148917
 SP403;Unisex sherpa dropped shoulders quarter zip sweatshirt;Wet Sand;3XL;96268;96263;196;;SP403_96268_96263;3663639148856
 SP404;Unisex sherpa dropped shoulders full zip sweatshirt;Black;XS;96680;96673;721;;SP404_96680_96673;3663639145381
-SP404;Unisex sherpa dropped shoulders full zip sweatshirt;Black;S;96680;96674;1405;;SP404_96680_96674;3663639145367
+SP404;Unisex sherpa dropped shoulders full zip sweatshirt;Black;S;96680;96674;1404;;SP404_96680_96674;3663639145367
 SP404;Unisex sherpa dropped shoulders full zip sweatshirt;Black;M;96680;96675;2555;;SP404_96680_96675;3663639145350
 SP404;Unisex sherpa dropped shoulders full zip sweatshirt;Black;L;96680;96676;2075;;SP404_96680_96676;3663639145343
 SP404;Unisex sherpa dropped shoulders full zip sweatshirt;Black;XL;96680;96677;1096;;SP404_96680_96677;3663639145374
-SP404;Unisex sherpa dropped shoulders full zip sweatshirt;Black;XXL;96680;96678;517;;SP404_96680_96678;3663639145398
+SP404;Unisex sherpa dropped shoulders full zip sweatshirt;Black;XXL;96680;96678;516;;SP404_96680_96678;3663639145398
 SP404;Unisex sherpa dropped shoulders full zip sweatshirt;Black;3XL;96680;96679;266;;SP404_96680_96679;3663639145336
 SP404;Unisex sherpa dropped shoulders full zip sweatshirt;Forest Khaki;XS;96681;96673;507;;SP404_96681_96673;3663639148979
-SP404;Unisex sherpa dropped shoulders full zip sweatshirt;Forest Khaki;S;96681;96674;1045;;SP404_96681_96674;3663639148955
-SP404;Unisex sherpa dropped shoulders full zip sweatshirt;Forest Khaki;M;96681;96675;1890;;SP404_96681_96675;3663639148948
+SP404;Unisex sherpa dropped shoulders full zip sweatshirt;Forest Khaki;S;96681;96674;1043;;SP404_96681_96674;3663639148955
+SP404;Unisex sherpa dropped shoulders full zip sweatshirt;Forest Khaki;M;96681;96675;1888;;SP404_96681_96675;3663639148948
 SP404;Unisex sherpa dropped shoulders full zip sweatshirt;Forest Khaki;L;96681;96676;1593;;SP404_96681_96676;3663639148931
 SP404;Unisex sherpa dropped shoulders full zip sweatshirt;Forest Khaki;XL;96681;96677;873;;SP404_96681_96677;3663639148962
-SP404;Unisex sherpa dropped shoulders full zip sweatshirt;Forest Khaki;XXL;96681;96678;400;;SP404_96681_96678;3663639148986
+SP404;Unisex sherpa dropped shoulders full zip sweatshirt;Forest Khaki;XXL;96681;96678;399;;SP404_96681_96678;3663639148986
 SP404;Unisex sherpa dropped shoulders full zip sweatshirt;Forest Khaki;3XL;96681;96679;142;;SP404_96681_96679;3663639148924
 SP404;Unisex sherpa dropped shoulders full zip sweatshirt;Wet Sand;XS;96684;96673;625;;SP404_96684_96673;3663639149044
-SP404;Unisex sherpa dropped shoulders full zip sweatshirt;Wet Sand;S;96684;96674;1289;;SP404_96684_96674;3663639149020
-SP404;Unisex sherpa dropped shoulders full zip sweatshirt;Wet Sand;M;96684;96675;2365;;SP404_96684_96675;3663639149013
+SP404;Unisex sherpa dropped shoulders full zip sweatshirt;Wet Sand;S;96684;96674;1288;;SP404_96684_96674;3663639149020
+SP404;Unisex sherpa dropped shoulders full zip sweatshirt;Wet Sand;M;96684;96675;2364;;SP404_96684_96675;3663639149013
 SP404;Unisex sherpa dropped shoulders full zip sweatshirt;Wet Sand;L;96684;96676;1988;;SP404_96684_96676;3663639149006
 SP404;Unisex sherpa dropped shoulders full zip sweatshirt;Wet Sand;XL;96684;96677;964;;SP404_96684_96677;3663639149037
 SP404;Unisex sherpa dropped shoulders full zip sweatshirt;Wet Sand;XXL;96684;96678;375;;SP404_96684_96678;3663639149051
@@ -485,7 +485,7 @@ SP501;Ladies' Oversize Linen Shirt;White;XL;96276;96273;100;;SP501_96276_96273;3
 SP504;Men's linen shirt;Adriatic Blue;XS;92004;91991;70;;SP504_92004_91991;3663938617404
 SP504;Men's linen shirt;Adriatic Blue;S;92004;91992;182;;SP504_92004_91992;3663938617374
 SP504;Men's linen shirt;Adriatic Blue;M;92004;91995;410;;SP504_92004_91995;3663938617367
-SP504;Men's linen shirt;Adriatic Blue;L;92004;91996;339;;SP504_92004_91996;3663938617350
+SP504;Men's linen shirt;Adriatic Blue;L;92004;91996;338;;SP504_92004_91996;3663938617350
 SP504;Men's linen shirt;Adriatic Blue;XL;92004;91999;219;;SP504_92004_91999;3663938617381
 SP504;Men's linen shirt;Adriatic Blue;XXL;92004;92000;121;;SP504_92004_92000;3663938617398
 SP504;Men's linen shirt;Adriatic Blue;3XL;92004;92003;62;;SP504_92004_92003;3663938617343
@@ -562,7 +562,7 @@ SP504;Men's linen shirt;Organic Khaki;3XL;92015;92003;61;;SP504_92015_92003;3663
 SP504;Men's linen shirt;Peacock Blue;XS;92016;91991;0;;SP504_92016_91991;3663938676258
 SP504;Men's linen shirt;Peacock Blue;S;92016;91992;72;;SP504_92016_91992;3663938439099
 SP504;Men's linen shirt;Peacock Blue;M;92016;91995;217;;SP504_92016_91995;3663938439082
-SP504;Men's linen shirt;Peacock Blue;L;92016;91996;258;;SP504_92016_91996;3663938439075
+SP504;Men's linen shirt;Peacock Blue;L;92016;91996;257;;SP504_92016_91996;3663938439075
 SP504;Men's linen shirt;Peacock Blue;XL;92016;91999;164;;SP504_92016_91999;3663938439105
 SP504;Men's linen shirt;Peacock Blue;XXL;92016;92000;135;;SP504_92016_92000;3663938439112
 SP504;Men's linen shirt;Peacock Blue;3XL;92016;92003;82;;SP504_92016_92003;3663938439068
@@ -582,10 +582,10 @@ SP504;Men's linen shirt;White;XXL;92018;92000;28;;SP504_92018_92000;366393824732
 SP504;Men's linen shirt;White;3XL;92018;92003;0;;SP504_92018_92003;3663938247274
 SP504;Men's linen shirt;Linen;XS;93455;91991;127;;SP504_93455_91991;3663938617329
 SP504;Men's linen shirt;Linen;S;93455;91992;107;;SP504_93455_91992;3663938247427
-SP504;Men's linen shirt;Linen;M;93455;91995;218;;SP504_93455_91995;3663938247410
-SP504;Men's linen shirt;Linen;L;93455;91996;291;;SP504_93455_91996;3663938247403
-SP504;Men's linen shirt;Linen;XL;93455;91999;13;;SP504_93455_91999;3663938247434
-SP504;Men's linen shirt;Linen;XXL;93455;92000;3;;SP504_93455_92000;3663938247441
+SP504;Men's linen shirt;Linen;M;93455;91995;214;;SP504_93455_91995;3663938247410
+SP504;Men's linen shirt;Linen;L;93455;91996;289;;SP504_93455_91996;3663938247403
+SP504;Men's linen shirt;Linen;XL;93455;91999;5;;SP504_93455_91999;3663938247434
+SP504;Men's linen shirt;Linen;XXL;93455;92000;0;;SP504_93455_92000;3663938247441
 SP504;Men's linen shirt;Linen;3XL;93455;92003;110;;SP504_93455_92003;3663938247397
 SP505;Ladies’ linen shirt;Anthracite Grey;XS;92102;92091;46;;SP505_92102_92091;3663938617947
 SP505;Ladies’ linen shirt;Anthracite Grey;S;92102;92093;142;;SP505_92102_92093;3663938617923
@@ -628,7 +628,7 @@ SP505;Ladies’ linen shirt;Organic Khaki;S;92109;92093;128;;SP505_92109_92093;366
 SP505;Ladies’ linen shirt;Organic Khaki;M;92109;92094;204;;SP505_92109_92094;3663938439143
 SP505;Ladies’ linen shirt;Organic Khaki;L;92109;92097;83;;SP505_92109_92097;3663938439150
 SP505;Ladies’ linen shirt;Organic Khaki;XL;92109;92098;64;;SP505_92109_92098;3663938439167
-SP505;Ladies’ linen shirt;Organic Khaki;XXL;92109;92101;92;;SP505_92109_92101;3663938439174
+SP505;Ladies’ linen shirt;Organic Khaki;XXL;92109;92101;93;;SP505_92109_92101;3663938439174
 SP505;Ladies’ linen shirt;Petal Rose;XS;92110;92091;68;;SP505_92110_92091;3663938618180
 SP505;Ladies’ linen shirt;Petal Rose;S;92110;92093;202;;SP505_92110_92093;3663938618166
 SP505;Ladies’ linen shirt;Petal Rose;M;92110;92094;192;;SP505_92110_92094;3663938618159
@@ -643,10 +643,10 @@ SP505;Ladies’ linen shirt;White;XL;92111;92098;74;;SP505_92111_92098;36639382474
 SP505;Ladies’ linen shirt;White;XXL;92111;92101;38;;SP505_92111_92101;3663938247502
 SP505;Ladies’ linen shirt;Linen;XS;93457;92091;15;;SP505_93457_92091;3663938247618
 SP505;Ladies’ linen shirt;Linen;S;93457;92093;153;;SP505_93457_92093;3663938247595
-SP505;Ladies’ linen shirt;Linen;M;93457;92094;27;;SP505_93457_92094;3663938247588
-SP505;Ladies’ linen shirt;Linen;L;93457;92097;69;;SP505_93457_92097;3663938247571
+SP505;Ladies’ linen shirt;Linen;M;93457;92094;23;;SP505_93457_92094;3663938247588
+SP505;Ladies’ linen shirt;Linen;L;93457;92097;67;;SP505_93457_92097;3663938247571
 SP505;Ladies’ linen shirt;Linen;XL;93457;92098;67;;SP505_93457_92098;3663938247601
-SP505;Ladies’ linen shirt;Linen;XXL;93457;92101;84;;SP505_93457_92101;3663938247625
+SP505;Ladies’ linen shirt;Linen;XXL;93457;92101;83;;SP505_93457_92101;3663938247625
 SP506IC;Eco-friendly men's shirt;Aquamarine;S;92118;92112;164;;SP506IC_92118_92112;3663938370538
 SP506IC;Eco-friendly men's shirt;Aquamarine;M;92118;92113;506;;SP506IC_92118_92113;3663938370521
 SP506IC;Eco-friendly men's shirt;Aquamarine;L;92118;92114;611;;SP506IC_92118_92114;3663938370514
@@ -703,7 +703,7 @@ SP507;Men's linen washed effect mao collar shirt;Washed Organic Khaki;XXL;89408;
 SP507;Men's linen washed effect mao collar shirt;Washed Organic Khaki;3XL;89408;92284;64;;SP507_89408_92284;3663938624501
 SP508;Unisex sherpa dropped shoulders overshirt;Black;XS;94062;94055;196;;SP508_94062_94055;3663639145596
 SP508;Unisex sherpa dropped shoulders overshirt;Black;S;94062;94056;364;;SP508_94062_94056;3663639145572
-SP508;Unisex sherpa dropped shoulders overshirt;Black;M;94062;94057;618;;SP508_94062_94057;3663639145565
+SP508;Unisex sherpa dropped shoulders overshirt;Black;M;94062;94057;616;;SP508_94062_94057;3663639145565
 SP508;Unisex sherpa dropped shoulders overshirt;Black;L;94062;94058;426;;SP508_94062_94058;3663639145558
 SP508;Unisex sherpa dropped shoulders overshirt;Black;XL;94062;94059;118;;SP508_94062_94059;3663639145589
 SP508;Unisex sherpa dropped shoulders overshirt;Black;XXL;94062;94060;88;;SP508_94062_94060;3663639145602
@@ -715,19 +715,19 @@ SP508;Unisex sherpa dropped shoulders overshirt;Forest Khaki;L;96277;94058;364;;
 SP508;Unisex sherpa dropped shoulders overshirt;Forest Khaki;XL;96277;94059;141;;SP508_96277_94059;3663639149105
 SP508;Unisex sherpa dropped shoulders overshirt;Forest Khaki;XXL;96277;94060;102;;SP508_96277_94060;3663639149129
 SP508;Unisex sherpa dropped shoulders overshirt;Forest Khaki;3XL;96277;94061;153;;SP508_96277_94061;3663639149068
-SP508;Unisex sherpa dropped shoulders overshirt;Wet Sand;XS;96278;94055;58;;SP508_96278_94055;3663639149181
-SP508;Unisex sherpa dropped shoulders overshirt;Wet Sand;S;96278;94056;224;;SP508_96278_94056;3663639149167
-SP508;Unisex sherpa dropped shoulders overshirt;Wet Sand;M;96278;94057;529;;SP508_96278_94057;3663639149150
-SP508;Unisex sherpa dropped shoulders overshirt;Wet Sand;L;96278;94058;481;;SP508_96278_94058;3663639149143
-SP508;Unisex sherpa dropped shoulders overshirt;Wet Sand;XL;96278;94059;253;;SP508_96278_94059;3663639149174
+SP508;Unisex sherpa dropped shoulders overshirt;Wet Sand;XS;96278;94055;57;;SP508_96278_94055;3663639149181
+SP508;Unisex sherpa dropped shoulders overshirt;Wet Sand;S;96278;94056;223;;SP508_96278_94056;3663639149167
+SP508;Unisex sherpa dropped shoulders overshirt;Wet Sand;M;96278;94057;525;;SP508_96278_94057;3663639149150
+SP508;Unisex sherpa dropped shoulders overshirt;Wet Sand;L;96278;94058;479;;SP508_96278_94058;3663639149143
+SP508;Unisex sherpa dropped shoulders overshirt;Wet Sand;XL;96278;94059;252;;SP508_96278_94059;3663639149174
 SP508;Unisex sherpa dropped shoulders overshirt;Wet Sand;XXL;96278;94060;128;;SP508_96278_94060;3663639149198
 SP508;Unisex sherpa dropped shoulders overshirt;Wet Sand;3XL;96278;94061;174;;SP508_96278_94061;3663639149136
 SP509;Men's linen bowling collar short-sleeved shirt;Linen;XS;92132;92125;50;;SP509_92132_92125;3663938577715
 SP509;Men's linen bowling collar short-sleeved shirt;Linen;S;92132;92126;282;;SP509_92132_92126;3663938577692
 SP509;Men's linen bowling collar short-sleeved shirt;Linen;M;92132;92127;193;;SP509_92132_92127;3663938577685
-SP509;Men's linen bowling collar short-sleeved shirt;Linen;L;92132;92128;388;;SP509_92132_92128;3663938577678
-SP509;Men's linen bowling collar short-sleeved shirt;Linen;XL;92132;92129;298;;SP509_92132_92129;3663938577708
-SP509;Men's linen bowling collar short-sleeved shirt;Linen;XXL;92132;92130;64;;SP509_92132_92130;3663938577722
+SP509;Men's linen bowling collar short-sleeved shirt;Linen;L;92132;92128;385;;SP509_92132_92128;3663938577678
+SP509;Men's linen bowling collar short-sleeved shirt;Linen;XL;92132;92129;292;;SP509_92132_92129;3663938577708
+SP509;Men's linen bowling collar short-sleeved shirt;Linen;XXL;92132;92130;59;;SP509_92132_92130;3663938577722
 SP509;Men's linen bowling collar short-sleeved shirt;Linen;3XL;92132;92131;3;;SP509_92132_92131;3663938577661
 SP509;Men's linen bowling collar short-sleeved shirt;Linen Blue;XS;92133;92125;65;;SP509_92133_92125;3663938577647
 SP509;Men's linen bowling collar short-sleeved shirt;Linen Blue;S;92133;92126;120;;SP509_92133_92126;3663938577623
@@ -821,7 +821,7 @@ SP517;Men's Linen Short-sleeved Shirt;Organic Khaki;M;89424;89417;77;;SP517_8942
 SP517;Men's Linen Short-sleeved Shirt;Organic Khaki;L;89424;89418;101;;SP517_89424_89418;3663938622422
 SP517;Men's Linen Short-sleeved Shirt;Organic Khaki;XL;89424;89419;55;;SP517_89424_89419;3663938622453
 SP517;Men's Linen Short-sleeved Shirt;Organic Khaki;XXL;89424;89420;59;;SP517_89424_89420;3663938622484
-SP517;Men's Linen Short-sleeved Shirt;Organic Khaki;3XL;89424;89421;101;;SP517_89424_89421;3663938622514
+SP517;Men's Linen Short-sleeved Shirt;Organic Khaki;3XL;89424;89421;100;;SP517_89424_89421;3663938622514
 SP518;Men's Linen Shirt;Linen Sand;S;89431;89425;38;;SP518_89431_89425;3663938622521
 SP518;Men's Linen Shirt;Linen Sand;M;89431;89426;71;;SP518_89431_89426;3663938622552
 SP518;Men's Linen Shirt;Linen Sand;L;89431;89427;75;;SP518_89431_89427;3663938622583
@@ -830,7 +830,7 @@ SP518;Men's Linen Shirt;Linen Sand;XXL;89431;89429;68;;SP518_89431_89429;3663938
 SP518;Men's Linen Shirt;Linen Sand;3XL;89431;89430;88;;SP518_89431_89430;3663938622675
 SP518;Men's Linen Shirt;Navy Blue;S;89432;89425;109;;SP518_89432_89425;3663938622538
 SP518;Men's Linen Shirt;Navy Blue;M;89432;89426;145;;SP518_89432_89426;3663938622569
-SP518;Men's Linen Shirt;Navy Blue;L;89432;89427;149;;SP518_89432_89427;3663938622590
+SP518;Men's Linen Shirt;Navy Blue;L;89432;89427;148;;SP518_89432_89427;3663938622590
 SP518;Men's Linen Shirt;Navy Blue;XL;89432;89428;115;;SP518_89432_89428;3663938622620
 SP518;Men's Linen Shirt;Navy Blue;XXL;89432;89429;94;;SP518_89432_89429;3663938622651
 SP518;Men's Linen Shirt;Navy Blue;3XL;89432;89430;56;;SP518_89432_89430;3663938622682
@@ -841,7 +841,7 @@ SP518;Men's Linen Shirt;Organic Khaki;XL;89433;89428;90;;SP518_89433_89428;36639
 SP518;Men's Linen Shirt;Organic Khaki;XXL;89433;89429;79;;SP518_89433_89429;3663938622668
 SP518;Men's Linen Shirt;Organic Khaki;3XL;89433;89430;60;;SP518_89433_89430;3663938622699
 SP519;Eco-friendly men's washed effect corduroy overshirt;Washed Brown Sugar;S;89439;89434;274;;SP519_89439_89434;3663639129909
-SP519;Eco-friendly men's washed effect corduroy overshirt;Washed Brown Sugar;M;89439;89435;431;;SP519_89439_89435;3663639129930
+SP519;Eco-friendly men's washed effect corduroy overshirt;Washed Brown Sugar;M;89439;89435;430;;SP519_89439_89435;3663639129930
 SP519;Eco-friendly men's washed effect corduroy overshirt;Washed Brown Sugar;L;89439;89436;452;;SP519_89439_89436;3663639129961
 SP519;Eco-friendly men's washed effect corduroy overshirt;Washed Brown Sugar;XL;89439;89437;283;;SP519_89439_89437;3663639129992
 SP519;Eco-friendly men's washed effect corduroy overshirt;Washed Brown Sugar;XXL;89439;89438;191;;SP519_89439_89438;3663639130028
@@ -870,10 +870,10 @@ SP522;Eco-friendly men's jersey washed effect bowling collar short-sleeved shirt
 SP522;Eco-friendly men's jersey washed effect bowling collar short-sleeved shirt;Washed Organic Khaki;M;89456;89451;964;;SP522_89456_89451;3663938622736
 SP522;Eco-friendly men's jersey washed effect bowling collar short-sleeved shirt;Washed Organic Khaki;L;89456;89452;826;;SP522_89456_89452;3663938622750
 SP522;Eco-friendly men's jersey washed effect bowling collar short-sleeved shirt;Washed Organic Khaki;XL;89456;89453;665;;SP522_89456_89453;3663938622774
-SP522;Eco-friendly men's jersey washed effect bowling collar short-sleeved shirt;Washed Organic Khaki;XXL;89456;89454;153;;SP522_89456_89454;3663938622798
+SP522;Eco-friendly men's jersey washed effect bowling collar short-sleeved shirt;Washed Organic Khaki;XXL;89456;89454;152;;SP522_89456_89454;3663938622798
 SP523;Ladie's Linen Bowling Collar Short-Sleeved Shirt;Ivory;XS;89462;89457;60;;SP523_89462_89457;3663639130578
 SP523;Ladie's Linen Bowling Collar Short-Sleeved Shirt;Ivory;S;89462;89458;58;;SP523_89462_89458;3663639130592
-SP523;Ladie's Linen Bowling Collar Short-Sleeved Shirt;Ivory;M;89462;89459;62;;SP523_89462_89459;3663639130615
+SP523;Ladie's Linen Bowling Collar Short-Sleeved Shirt;Ivory;M;89462;89459;61;;SP523_89462_89459;3663639130615
 SP523;Ladie's Linen Bowling Collar Short-Sleeved Shirt;Ivory;L;89462;89460;0;;SP523_89462_89460;3663639130639
 SP523;Ladie's Linen Bowling Collar Short-Sleeved Shirt;Ivory;XL;89462;89461;9;;SP523_89462_89461;3663639130653
 SP523;Ladie's Linen Bowling Collar Short-Sleeved Shirt;Organic Khaki;XS;89463;89457;88;;SP523_89463_89457;3663639130585
@@ -945,7 +945,7 @@ SP600;Men's washed effect linen blazer;Washed Navy Blue;56 FR;98197;98191;36;;SP
 SP600;Men's washed effect linen blazer;Washed Navy Blue;58 FR;98197;98192;2;;SP600_98197_98192;3663639151337
 SP603;Men's sherpa vest;Black;S;94071;94065;1153;;SP603_94071_94065;3663639145787
 SP603;Men's sherpa vest;Black;M;94071;94066;2555;;SP603_94071_94066;3663639145770
-SP603;Men's sherpa vest;Black;L;94071;94067;2528;;SP603_94071_94067;3663639145763
+SP603;Men's sherpa vest;Black;L;94071;94067;2527;;SP603_94071_94067;3663639145763
 SP603;Men's sherpa vest;Black;XL;94071;94068;1095;;SP603_94071_94068;3663639145794
 SP603;Men's sherpa vest;Black;XXL;94071;94069;562;;SP603_94071_94069;3663639145800
 SP603;Men's sherpa vest;Black;3XL;94071;94070;250;;SP603_94071_94070;3663639145756
@@ -955,20 +955,20 @@ SP603;Men's sherpa vest;Forest Khaki;L;96279;94067;2051;;SP603_96279_94067;36636
 SP603;Men's sherpa vest;Forest Khaki;XL;96279;94068;960;;SP603_96279_94068;3663639149242
 SP603;Men's sherpa vest;Forest Khaki;XXL;96279;94069;452;;SP603_96279_94069;3663639149259
 SP603;Men's sherpa vest;Forest Khaki;3XL;96279;94070;155;;SP603_96279_94070;3663639149204
-SP603;Men's sherpa vest;Wet Sand;S;96280;94065;1139;;SP603_96280_94065;3663639149297
-SP603;Men's sherpa vest;Wet Sand;M;96280;94066;2285;;SP603_96280_94066;3663639149280
-SP603;Men's sherpa vest;Wet Sand;L;96280;94067;1336;;SP603_96280_94067;3663639149273
+SP603;Men's sherpa vest;Wet Sand;S;96280;94065;1129;;SP603_96280_94065;3663639149297
+SP603;Men's sherpa vest;Wet Sand;M;96280;94066;2279;;SP603_96280_94066;3663639149280
+SP603;Men's sherpa vest;Wet Sand;L;96280;94067;1327;;SP603_96280_94067;3663639149273
 SP603;Men's sherpa vest;Wet Sand;XL;96280;94068;778;;SP603_96280_94068;3663639149303
 SP603;Men's sherpa vest;Wet Sand;XXL;96280;94069;638;;SP603_96280_94069;3663639149310
 SP603;Men's sherpa vest;Wet Sand;3XL;96280;94070;252;;SP603_96280_94070;3663639149266
-SP604;Ladies' sherpa vest;Black;XS;94079;94074;97;;SP604_94079_94074;3663639145978
+SP604;Ladies' sherpa vest;Black;XS;94079;94074;96;;SP604_94079_94074;3663639145978
 SP604;Ladies' sherpa vest;Black;S;94079;94075;327;;SP604_94079_94075;3663639145954
 SP604;Ladies' sherpa vest;Black;M;94079;94076;220;;SP604_94079_94076;3663639145947
-SP604;Ladies' sherpa vest;Black;L;94079;94077;73;;SP604_94079_94077;3663639145930
+SP604;Ladies' sherpa vest;Black;L;94079;94077;72;;SP604_94079_94077;3663639145930
 SP604;Ladies' sherpa vest;Black;XL;94079;94078;69;;SP604_94079_94078;3663639145961
 SP604;Ladies' sherpa vest;Forest Khaki;XS;96281;94074;0;;SP604_96281_94074;3663639149365
-SP604;Ladies' sherpa vest;Forest Khaki;S;96281;94075;232;;SP604_96281_94075;3663639149341
-SP604;Ladies' sherpa vest;Forest Khaki;M;96281;94076;157;;SP604_96281_94076;3663639149334
+SP604;Ladies' sherpa vest;Forest Khaki;S;96281;94075;231;;SP604_96281_94075;3663639149341
+SP604;Ladies' sherpa vest;Forest Khaki;M;96281;94076;156;;SP604_96281_94076;3663639149334
 SP604;Ladies' sherpa vest;Forest Khaki;L;96281;94077;0;;SP604_96281_94077;3663639149327
 SP604;Ladies' sherpa vest;Forest Khaki;XL;96281;94078;76;;SP604_96281_94078;3663639149358
 SP604;Ladies' sherpa vest;Wet Sand;XS;96282;94074;0;;SP604_96282_94074;3663639149419
@@ -982,11 +982,11 @@ SP706;Eco-friendly men's striped swim shorts;White / Iron Grey Stripes;L;99707;9
 SP706;Eco-friendly men's striped swim shorts;White / Iron Grey Stripes;XL;99707;99705;392;;SP706_99707_99705;3663639152068
 SP706;Eco-friendly men's striped swim shorts;White / Iron Grey Stripes;XXL;99707;99706;142;;SP706_99707_99706;3663639152075
 SP706;Eco-friendly men's striped swim shorts;White / Iron Grey Stripes;3XL;99707;100032;96;;SP706_99707_100032;3663639154680
-SP706;Eco-friendly men's striped swim shorts;White / Navy Blue Stripes;S;99708;99702;178;;SP706_99708_99702;3663639152082
-SP706;Eco-friendly men's striped swim shorts;White / Navy Blue Stripes;M;99708;99703;363;;SP706_99708_99703;3663639152105
-SP706;Eco-friendly men's striped swim shorts;White / Navy Blue Stripes;L;99708;99704;473;;SP706_99708_99704;3663639152099
-SP706;Eco-friendly men's striped swim shorts;White / Navy Blue Stripes;XL;99708;99705;358;;SP706_99708_99705;3663639152112
-SP706;Eco-friendly men's striped swim shorts;White / Navy Blue Stripes;XXL;99708;99706;131;;SP706_99708_99706;3663639152129
+SP706;Eco-friendly men's striped swim shorts;White / Navy Blue Stripes;S;99708;99702;163;;SP706_99708_99702;3663639152082
+SP706;Eco-friendly men's striped swim shorts;White / Navy Blue Stripes;M;99708;99703;341;;SP706_99708_99703;3663639152105
+SP706;Eco-friendly men's striped swim shorts;White / Navy Blue Stripes;L;99708;99704;453;;SP706_99708_99704;3663639152099
+SP706;Eco-friendly men's striped swim shorts;White / Navy Blue Stripes;XL;99708;99705;348;;SP706_99708_99705;3663639152112
+SP706;Eco-friendly men's striped swim shorts;White / Navy Blue Stripes;XXL;99708;99706;121;;SP706_99708_99706;3663639152129
 SP706;Eco-friendly men's striped swim shorts;White / Navy Blue Stripes;3XL;99708;100032;97;;SP706_99708_100032;3663639154697
 SP708;Eco-friendly men's linen and organic cotton trousers;Navy Blue;XS;92180;92173;39;;SP708_92180_92173;3663938328423
 SP708;Eco-friendly men's linen and organic cotton trousers;Navy Blue;S;92180;92174;270;;SP708_92180_92174;3663938328409
@@ -1178,7 +1178,7 @@ SP730;Men's textured bermuda;Sandstone;XXL;99725;99723;54;;SP730_99725_99723;366
 SP732;Eco-friendly men's linen washed effect trousers;Washed Navy Blue;38 FR;89478;89471;89;;SP732_89478_89471;3663938625270
 SP732;Eco-friendly men's linen washed effect trousers;Washed Navy Blue;40 FR;89478;89472;147;;SP732_89478_89472;3663938625287
 SP732;Eco-friendly men's linen washed effect trousers;Washed Navy Blue;42 FR;89478;89473;160;;SP732_89478_89473;3663938625294
-SP732;Eco-friendly men's linen washed effect trousers;Washed Navy Blue;44 FR;89478;89474;45;;SP732_89478_89474;3663938625300
+SP732;Eco-friendly men's linen washed effect trousers;Washed Navy Blue;44 FR;89478;89474;44;;SP732_89478_89474;3663938625300
 SP732;Eco-friendly men's linen washed effect trousers;Washed Navy Blue;46 FR;89478;89475;58;;SP732_89478_89475;3663938625317
 SP732;Eco-friendly men's linen washed effect trousers;Washed Navy Blue;48 FR;89478;89476;28;;SP732_89478_89476;3663938625324
 SP732;Eco-friendly men's linen washed effect trousers;Washed Navy Blue;50 FR;89478;89477;58;;SP732_89478_89477;3663938625331
@@ -1195,7 +1195,7 @@ SP732;Eco-friendly men's linen washed effect trousers;Washed White;42 FR;89480;8
 SP732;Eco-friendly men's linen washed effect trousers;Washed White;44 FR;89480;89474;350;;SP732_89480_89474;3663938625447
 SP732;Eco-friendly men's linen washed effect trousers;Washed White;46 FR;89480;89475;159;;SP732_89480_89475;3663938625454
 SP732;Eco-friendly men's linen washed effect trousers;Washed White;48 FR;89480;89476;101;;SP732_89480_89476;3663938625461
-SP732;Eco-friendly men's linen washed effect trousers;Washed White;50 FR;89480;89477;89;;SP732_89480_89477;3663938625478
+SP732;Eco-friendly men's linen washed effect trousers;Washed White;50 FR;89480;89477;90;;SP732_89480_89477;3663938625478
 SP733;Ladies' Linen Washed Effect Trousers;Washed Navy Blue;XS;92241;92235;128;;SP733_92241_92235;3663938625522
 SP733;Ladies' Linen Washed Effect Trousers;Washed Navy Blue;S;92241;92236;156;;SP733_92241_92236;3663938625508
 SP733;Ladies' Linen Washed Effect Trousers;Washed Navy Blue;M;92241;92237;245;;SP733_92241_92237;3663938625492
@@ -1283,7 +1283,7 @@ SP800;Unisex socks;Apricot;43/45 EU;92250;92246;0;;SP800_92250_92246;36639382822
 SP800;Unisex socks;Aquamarine;39/41 EU;92251;92244;33;;SP800_92251_92244;3663938282305
 SP800;Unisex socks;Aquamarine;41/43 EU;92251;92245;17;;SP800_92251_92245;3663938282312
 SP800;Unisex socks;Aquamarine;43/45 EU;92251;92246;10;;SP800_92251_92246;3663938282329
-SP800;Unisex socks;Black;39/41 EU;92252;92244;254;;SP800_92252_92244;3663938282336
+SP800;Unisex socks;Black;39/41 EU;92252;92244;241;;SP800_92252_92244;3663938282336
 SP800;Unisex socks;Black;41/43 EU;92252;92245;0;;SP800_92252_92245;3663938282343
 SP800;Unisex socks;Black;43/45 EU;92252;92246;155;;SP800_92252_92246;3663938282350
 SP800;Unisex socks;Clementine Heather;39/41 EU;92253;92244;0;;SP800_92253_92244;3663938282367
@@ -1341,7 +1341,7 @@ SP800;Unisex socks;Organic Khaki;39/41 EU;92270;92244;42;;SP800_92270_92244;3663
 SP800;Unisex socks;Organic Khaki;41/43 EU;92270;92245;0;;SP800_92270_92245;3663938282916
 SP800;Unisex socks;Organic Khaki;43/45 EU;92270;92246;40;;SP800_92270_92246;3663938282923
 SP800;Unisex socks;Organic Khaki Heather;39/41 EU;92271;92244;35;;SP800_92271_92244;3663938282879
-SP800;Unisex socks;Organic Khaki Heather;41/43 EU;92271;92245;63;;SP800_92271_92245;3663938282886
+SP800;Unisex socks;Organic Khaki Heather;41/43 EU;92271;92245;62;;SP800_92271_92245;3663938282886
 SP800;Unisex socks;Organic Khaki Heather;43/45 EU;92271;92246;97;;SP800_92271_92246;3663938282893
 SP800;Unisex socks;Paprika;39/41 EU;92272;92244;2;;SP800_92272_92244;3663938282930
 SP800;Unisex socks;Paprika;41/43 EU;92272;92245;0;;SP800_92272_92245;3663938282947
@@ -1356,7 +1356,7 @@ SP800;Unisex socks;Peacock Blue;39/41 EU;92275;92244;81;;SP800_92275_92244;36639
 SP800;Unisex socks;Peacock Blue;41/43 EU;92275;92245;52;;SP800_92275_92245;3663938283036
 SP800;Unisex socks;Peacock Blue;43/45 EU;92275;92246;131;;SP800_92275_92246;3663938283043
 SP800;Unisex socks;Petal Rose;39/41 EU;92276;92244;0;;SP800_92276_92244;3663938283050
-SP800;Unisex socks;Petal Rose;41/43 EU;92276;92245;76;;SP800_92276_92245;3663938283067
+SP800;Unisex socks;Petal Rose;41/43 EU;92276;92245;75;;SP800_92276_92245;3663938283067
 SP800;Unisex socks;Petal Rose;43/45 EU;92276;92246;53;;SP800_92276_92246;3663938283074
 SP800;Unisex socks;Pineapple;39/41 EU;92277;92244;0;;SP800_92277_92244;3663938283081
 SP800;Unisex socks;Pineapple;41/43 EU;92277;92245;0;;SP800_92277_92245;3663938283098
@@ -1378,7 +1378,7 @@ SP800;Unisex socks;White;41/43 EU;92282;92245;0;;SP800_92282_92245;3663938283241
 SP800;Unisex socks;White;43/45 EU;92282;92246;0;;SP800_92282_92246;3663938283258
 SP900;Eco-friendly Men's Round Neck Jumper;Black;S;93546;93540;110;;SP900_93546_93540;3663938718576
 SP900;Eco-friendly Men's Round Neck Jumper;Black;M;93546;93541;244;;SP900_93546_93541;3663938718613
-SP900;Eco-friendly Men's Round Neck Jumper;Black;L;93546;93542;419;;SP900_93546_93542;3663938718651
+SP900;Eco-friendly Men's Round Neck Jumper;Black;L;93546;93542;418;;SP900_93546_93542;3663938718651
 SP900;Eco-friendly Men's Round Neck Jumper;Black;XL;93546;93543;196;;SP900_93546_93543;3663938718699
 SP900;Eco-friendly Men's Round Neck Jumper;Black;XXL;93546;93544;147;;SP900_93546_93544;3663938718736
 SP900;Eco-friendly Men's Round Neck Jumper;Black;3XL;93546;93545;46;;SP900_93546_93545;3663938719108
@@ -1405,7 +1405,7 @@ SP901;Men's jumper with polo collar;Ivory;M;94220;94216;188;;SP901_94220_94216;3
 SP901;Men's jumper with polo collar;Ivory;L;94220;94217;162;;SP901_94220_94217;3663938718347
 SP901;Men's jumper with polo collar;Ivory;XL;94220;94218;104;;SP901_94220_94218;3663938718378
 SP901;Men's jumper with polo collar;Ivory;XXL;94220;94219;68;;SP901_94220_94219;3663938718408
-SP901;Men's jumper with polo collar;Navy Blue;S;94221;94215;60;;SP901_94221_94215;3663938718293
+SP901;Men's jumper with polo collar;Navy Blue;S;94221;94215;59;;SP901_94221_94215;3663938718293
 SP901;Men's jumper with polo collar;Navy Blue;M;94221;94216;195;;SP901_94221_94216;3663938718323
 SP901;Men's jumper with polo collar;Navy Blue;L;94221;94217;189;;SP901_94221_94217;3663938718354
 SP901;Men's jumper with polo collar;Navy Blue;XL;94221;94218;129;;SP901_94221_94218;3663938718385
@@ -1445,7 +1445,7 @@ SP921;Eco-friendly ladies’ V-neck lyocell jumper;Ivory;M;91977;91971;0;;SP921_91
 SP921;Eco-friendly ladies’ V-neck lyocell jumper;Ivory;L;91977;91972;1;;SP921_91977_91972;3663938327549
 SP921;Eco-friendly ladies’ V-neck lyocell jumper;Ivory;XL;91977;91973;87;;SP921_91977_91973;3663938327570
 SP921;Eco-friendly ladies’ V-neck lyocell jumper;Ivory;XXL;91977;91974;146;;SP921_91977_91974;3663938327594
-SP921;Eco-friendly ladies’ V-neck lyocell jumper;Navy Blue;XS;91978;91969;13;;SP921_91978_91969;3663938327648
+SP921;Eco-friendly ladies’ V-neck lyocell jumper;Navy Blue;XS;91978;91969;12;;SP921_91978_91969;3663938327648
 SP921;Eco-friendly ladies’ V-neck lyocell jumper;Navy Blue;S;91978;91970;0;;SP921_91978_91970;3663938327624
 SP921;Eco-friendly ladies’ V-neck lyocell jumper;Navy Blue;M;91978;91971;20;;SP921_91978_91971;3663938327617
 SP921;Eco-friendly ladies’ V-neck lyocell jumper;Navy Blue;L;91978;91972;13;;SP921_91978_91972;3663938327600
